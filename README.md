@@ -24,6 +24,8 @@ Ink is a Free Shadcn UI Blog Landing Page template to publish articles, insights
 
 [View Documentation](https://shadcnstudio.com/docs/getting-started/shadcn-studio-template-astro)
 
+**Requirements:** Node.js 22.23.4 or later.
+
 <p>
   Supported by
   <a href="https://shadcnstudio.com" target="_blank">

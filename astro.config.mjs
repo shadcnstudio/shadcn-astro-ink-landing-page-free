@@ -60,20 +60,9 @@ export default defineConfig({
       }
     })
   ],
-  output: 'static',
   compressHTML: true,
-  build: {
-    inlineStylesheets: 'auto'
-  },
   vite: {
-    plugins: [tailwindcss()],
-    build: {
-      cssMinify: true,
-      minify: 'esbuild'
-    },
-    ssr: {
-      noExternal: ['@radix-ui/*']
-    }
+    plugins: [tailwindcss()]
   },
   markdown: {
     shikiConfig: {
